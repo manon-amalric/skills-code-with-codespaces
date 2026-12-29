@@ -9,10 +9,14 @@
   },
   "customizations": {
     "vscode": {
+       "customizations": {
+    "postCreateCommand": ".devcontainer/postCreate.sh" {
       "extensions": [
         "ms-python.python",
         "ms-python.debugpy"
       ]
     }
   }
+  }
+
 }
